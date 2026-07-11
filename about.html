@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Aperture</title>
+<meta name="description" content="Aperture funds and streams independent documentary film. Here's our story, our numbers, and the people behind the archive.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="container">
+    <div class="nav-left">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-word">APERTURE</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="documentaries.html">Documentaries</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="nav-right">
+      <button class="icon-btn" aria-label="Search documentaries" onclick="goSearch()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <a href="login.html" class="btn btn-outline btn-sm">Sign In</a>
+      <button class="nav-burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="documentaries.html">Documentaries</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="login.html" class="btn btn-fill">Sign In</a>
+</div>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="eyebrow">Our Mission</div>
+    <h1 class="page-title">We fund the films the networks pass on</h1>
+    <p class="page-lede">Aperture started as a way to get long-form, single-director documentaries in front of an audience without cutting them down to fit a broadcast slot. That's still the whole job.</p>
+  </div>
+</header>
+
+<main>
+  <section class="section-pad-sm">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat-card reveal">
+          <div class="stat-num">140+</div>
+          <div class="stat-label">Documentaries funded or acquired since 2014</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num">900+</div>
+          <div class="stat-label">Hours of original footage in the archive</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num">34</div>
+          <div class="stat-label">Countries our correspondent network covers</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num">12</div>
+          <div class="stat-label">Festival awards for films we backed first</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad">
+    <div class="container">
+      <div class="two-col">
+        <div class="editorial reveal">
+          <div class="eyebrow-static">How We Work</div>
+          <h2 class="h2">Editorial control stays with the director</h2>
+          <p>Most of what we carry starts as a pitch from a filmmaker who already knows the story — not a subject we've assigned. We fund the shoot, cover festival costs where we can, and take a license to stream the finished cut. We don't take an edit pass.</p>
+          <p>That means a two-hour film about a decommissioned reactor stays two hours. A quiet, dialogue-light study of a caribou migration doesn't get a narrator added to "improve pacing." If a story needs ninety minutes of silence to land, it gets ninety minutes of silence.</p>
+          <p>We're a small team. We watch everything we carry before it goes up, and we still introduce most of it to friends the same way we'd recommend a book.</p>
+        </div>
+        <div class="reveal">
+          <div class="eyebrow-static">Our Story</div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">2014</div>
+              <div class="timeline-text">Founded in a rented editing bay by three former broadcast producers, tired of six-minute segments.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2017</div>
+              <div class="timeline-text">First festival premiere under the Aperture name — and the first film we funded before a single frame existed.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2020</div>
+              <div class="timeline-text">Crossed 100 hours of original footage in the archive, entirely from independent directors.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2023</div>
+              <div class="timeline-text">Opened a correspondent network spanning 20 countries to help local filmmakers reach us directly.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2026</div>
+              <div class="timeline-text">Today: a weekly premiere slate, a slower catalog worth returning to, and no plans to add commercials.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad-sm">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:32px;">
+        <div class="eyebrow-static">The Team</div>
+        <h2 class="h2">Small, and mostly former filmmakers</h2>
+      </div>
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <div class="avatar" style="background: var(--amber); color:#1a1305;">PN</div>
+          <div class="team-name">Priya Nandakumar</div>
+          <div class="team-role">Head of Programming</div>
+        </div>
+        <div class="team-card reveal">
+          <div class="avatar" style="background: var(--rust);">MF</div>
+          <div class="team-name">Marcus Ferreira</div>
+          <div class="team-role">Director Relations</div>
+        </div>
+        <div class="team-card reveal">
+          <div class="avatar" style="background:#5b6472;">EV</div>
+          <div class="team-name">Elin Voss</div>
+          <div class="team-role">Chief Archivist</div>
+        </div>
+        <div class="team-card reveal">
+          <div class="avatar" style="background:#8a6d3b;">TR</div>
+          <div class="team-name">Tomás Reyes</div>
+          <div class="team-role">Engineering Lead</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad-sm">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <div>
+          <h2 class="h2">Have a film in progress?</h2>
+          <p>We fund a small slate every year and read every pitch ourselves.</p>
+        </div>
+        <a href="contact.html" class="btn btn-fill">Pitch Us a Film</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-word">APERTURE</span>
+        </a>
+        <p>Independent documentary film, streamed the way it was cut — long takes, real time, no commercial breaks.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Aperture on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-6.9L4.4 22H1.3l8.1-9.3L1 2h7.1l4.9 6.4L18.9 2Zm-1.2 18h1.9L7.4 4H5.4l12.3 16Z"/></svg></a>
+          <a href="#" aria-label="Aperture on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Aperture on YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3V9z" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="documentaries.html">Documentaries</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="documentaries.html?cat=Nature%20%26%20Wildlife">Nature &amp; Wildlife</a></li>
+          <li><a href="documentaries.html?cat=Science">Science</a></li>
+          <li><a href="documentaries.html?cat=History">History</a></li>
+          <li><a href="documentaries.html?cat=Society">Society</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Stay in the loop</h4>
+        <form class="newsletter-form">
+          <div class="newsletter-row">
+            <input type="email" placeholder="you@email.com" required aria-label="Email address">
+            <button type="submit" class="btn btn-fill btn-sm">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Aperture Documentaries. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
